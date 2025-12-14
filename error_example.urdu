@@ -1,0 +1,11 @@
+// This file contains syntax errors to test Panic Mode Recovery
+
+عدد a = 10  // Error: Missing semicolon
+لکھو(a);
+
+اگر (a > 5 { // Error: Missing closing parenthesis
+    لکھو(a);
+}
+
+عدد b = 20;
+لکھو(b);

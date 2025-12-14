@@ -1,0 +1,11 @@
+// This file contains semantic errors
+
+عدد a = 10;
+لکھو(a);
+
+// Error 1: Undeclared Variable
+a = c + 5; 
+
+// Error 2: Type Mismatch (assigning float to int without cast)
+عدد b;
+b = 20.5;
